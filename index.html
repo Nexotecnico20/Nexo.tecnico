@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Nexo Técnico</title>
+
+<style>
+:root{
+  --bg:#0b0f14;
+  --panel:rgba(255,255,255,0.04);
+  --text:#e6edf3;
+  --muted:#9aa4af;
+  --line:rgba(255,255,255,0.08);
+
+  --pri:#00c2c7;
+  --accent:#7c3aed;
+
+  --shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+body{
+  margin:0;
+  font-family:Inter,Arial;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,194,199,.15), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(124,58,237,.15), transparent 40%),
+    var(--bg);
+  color:var(--text);
+}
+
+.wrap{width:min(1100px,90%);margin:auto}
+section{padding:90px 0}
+
+h1{font-size:clamp(2.8rem,5vw,5rem);line-height:1}
+h2{font-size:2rem}
+p{color:var(--muted)}
+
+.btn{
+  padding:14px 26px;
+  border-radius:999px;
+  font-weight:800;
+  display:inline-block;
+}
+
+.primary{
+  background:linear-gradient(135deg,var(--pri),var(--accent));
+  color:white;
+}
+
+.card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:20px;
+  backdrop-filter:blur(14px);
+  box-shadow:var(--shadow);
+}
+
+.grid{display:grid;gap:20px}
+@media(min-width:900px){
+  .grid-2{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<div class="wrap grid grid-2">
+
+<div>
+<h1>Deja de perder horas en tareas técnicas repetitivas.</h1>
+
+<p>Automatizo procesos en AutoCAD, PDFs y Excel para que tu equipo trabaje más rápido, con menos errores y sin retrabajo.</p>
+
+<a class="btn primary" href="#contacto">Solicitar diagnóstico gratuito</a>
+
+</div>
+
+<div class="card">
+<h3>Esto es para ti si:</h3>
+<p>• Repites tareas todos los días</p>
+<p>• Pierdes tiempo corrigiendo errores</p>
+<p>• Manejas muchos PDFs o planos</p>
+<p>• Excel ya no te alcanza</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="wrap">
+
+<h2>Qué hago exactamente</h2>
+
+<div class="grid grid-3">
+
+<div class="card">
+<h3>Diagnóstico</h3>
+<p>Analizo tu proceso y detecto dónde pierdes tiempo.</p>
+</div>
+
+<div class="card">
+<h3>Automatización</h3>
+<p>Desarrollo una solución adaptada a tu flujo real.</p>
+</div>
+
+<div class="card">
+<h3>Entrega</h3>
+<p>Recibes una herramienta lista para usar.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="wrap grid grid-2">
+
+<div class="card">
+<h2>Resultados que puedes esperar</h2>
+<p>• Reducción de tiempo hasta 70%</p>
+<p>• Menos errores humanos</p>
+<p>• Procesos más claros</p>
+</div>
+
+<div class="card">
+<h2>Por qué funciona</h2>
+<p>No uso soluciones genéricas. Todo se construye sobre tu proceso real.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contacto">
+<div class="wrap">
+
+<div class="card">
+<h2>Solicita tu diagnóstico</h2>
+
+<p>Cuéntame qué proceso estás haciendo manualmente y te diré cómo automatizarlo.</p>
+
+<form action="https://formspree.io/f/mlgawbob" method="POST">
+
+<input name="name" placeholder="Nombre" required>
+<input name="email" placeholder="Correo" required>
+<textarea name="message" placeholder="Describe tu proceso"></textarea>
+
+<button class="btn primary">Quiero automatizar esto</button>
+
+</form>
+
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
